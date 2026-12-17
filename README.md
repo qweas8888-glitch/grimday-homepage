@@ -35,3 +35,7 @@ Pages로 올렸다면: 프로젝트 → Custom domains → Set up a domain → �
 - 펜화: tofayel ahmed — https://unsplash.com/photos/2j8nnYUttmw
 대표 사진은 coherence-p.com 프로필 사진입니다.
 화실에서 직접 찍은 재료 사진이 생기면 public/images/mat_*.jpg 를 같은 이름으로 바꿔 넣으면 됩니다.
+
+## 자동 배포
+
+이 저장소의 main 브랜치에 올리면 Cloudflare Worker `grimday`에 자동으로 배포됩니다.
