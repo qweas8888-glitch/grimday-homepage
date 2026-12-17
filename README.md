@@ -33,6 +33,7 @@ Pages로 올렸다면: 프로젝트 → Custom domains → Set up a domain → �
 - 아크릴: Matthias Heyde — https://unsplash.com/photos/DVv2SCjkr-s
 - 수채화: Kseniya Lapteva — https://unsplash.com/photos/jQcR8gEbgvg
 - 펜화: tofayel ahmed — https://unsplash.com/photos/2j8nnYUttmw
+- 오일파스텔: Marina Yalanska — https://unsplash.com/photos/lnZnOqW6a_I
 대표 사진은 coherence-p.com 프로필 사진입니다.
 화실에서 직접 찍은 재료 사진이 생기면 public/images/mat_*.jpg 를 같은 이름으로 바꿔 넣으면 됩니다.
 
